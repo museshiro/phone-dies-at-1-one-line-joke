@@ -1,0 +1,1 @@
+{"description":"One-line joke about a phone dying at 1% battery, for the make.fun contest.","license":"MIT","main":"main.ts","name":"phone-dies-at-1-one-line-joke","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
